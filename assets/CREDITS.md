@@ -9,7 +9,8 @@
 - 动物：4 张集合图裁出 15 个独立透明 PNG。背景分割从外部白色区域开始，保留封闭的眼白、奶油色毛皮、鸡蛋及高光；清理相邻角色碎片和原地面阴影。蛙卵及尾鳍使用估算的半透明 Alpha；JPG 不包含原生 Alpha，无法无损恢复原始透明数据。
 - 场景：4 张 1376 × 768 原图转为高质量 WebP。使用同一比例完整显示，不拉伸或裁掉荷叶、树枝、叶片与鸡窝。
 - 摆尾：从处理后的原图预计算 22 张局部运动帧，存于 `animals/frog/motion/`。头部、眼睛及身体不重新绘制；WebP 保留 Alpha。
-- 图标及总结：复用同一批透明角色。`icon.png` 使用成年青蛙原图及原系列黄色底色。
+- 动物 Tabs 图标及总结：复用同一批透明角色。
+- 品牌 Logo 与 Favicon：原样使用[官方 Edcloud Logo](https://github.com/production248/tools-SmartGeometryLab-MathYear2/blob/main/edcloud-app-icon.png)，保存为 `edcloud-app-icon.png`，保持原始比例；已移除旧青蛙品牌图标 `icon.png`。
 
 用户提供图片的原始权利关系由提供者保留，本项目不将这些图片另行标记为 CC0。
 

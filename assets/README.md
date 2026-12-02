@@ -12,7 +12,7 @@ assets/
   backgrounds/        pond / garden / farm / coop.webp
   sounds/             17 个短 WAV 及 file:// 兼容的 bank.js
   music/              discovery.wav（32 秒循环原创音乐）
-  icon.png            与新成年青蛙一致的应用图标
+  edcloud-app-icon.png 官方 Edcloud 品牌 Logo 与 Favicon
 ```
 
 角色尺寸、路径、缩略图和图层入口在 `js/models.js`；场景定位和事件动画在 `js/scenes.js`。全场景使用 1376 × 768 坐标，CSS 保持同一比例，桌面、手机及全屏共用相同位置。需要调整角色时修改相对坐标，不要拉伸环境图。
