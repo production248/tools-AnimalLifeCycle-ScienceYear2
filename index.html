@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ms">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffc129">
+  <meta name="description" content="Animal Life Cycle Lab — makmal interaktif Sains Tahun 2. Perhatikan kitar hidup katak, kupu-kupu, lembu dan ayam.">
+  <title>Kitar Hidup Haiwan · Animal Life Cycle Lab</title>
+  <link rel="icon" href="assets/icon.png" type="image/png">
+  <link rel="stylesheet" href="css/styles.css">
+  <script defer src="js/content.js"></script>
+  <script defer src="js/behavior.js"></script>
+  <script defer src="js/models.js"></script>
+  <script defer src="js/scenes.js"></script>
+  <script defer src="assets/sounds/bank.js"></script>
+  <script defer src="js/audio.js"></script>
+  <script defer src="js/app.js"></script>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <div class="brand">
+        <img class="brand-icon" src="assets/icon.png" width="58" height="58" alt="">
+        <div><h1 data-i18n="title">Kitar Hidup Haiwan</h1><p data-i18n="subtitle">Sains Tahun 2 · Unit 4: Haiwan</p></div>
+      </div>
+      <div class="top-actions">
+        <button id="fullscreen" class="icon-button" type="button" aria-pressed="false"><span aria-hidden="true">⛶</span><span id="fullscreen-text">Skrin penuh</span></button>
+        <button id="sound" class="icon-button" type="button" aria-pressed="true"><span id="sound-icon" aria-hidden="true">♪</span><span id="sound-text">Bunyi</span></button>
+        <button id="music" class="icon-button" type="button" aria-pressed="true"><span id="music-icon" aria-hidden="true">♫</span><span id="music-text">Muzik</span></button>
+        <div class="language-switch" role="group" data-label="language">
+          <button type="button" data-lang="ms" lang="ms" class="active" aria-pressed="true">BM</button>
+          <button type="button" data-lang="zh" lang="zh-Hans" aria-pressed="false">中文</button>
+          <button type="button" data-lang="en" lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </header>
+    <nav class="mode-tabs" role="tablist" data-label="animals">
+      <button id="tab-frog" type="button" role="tab" data-animal="frog" aria-controls="lab-panel" aria-selected="true" class="active"><span class="tab-icon" data-icon="frog" aria-hidden="true"></span><span data-animal-name="frog">Katak</span></button>
+      <button id="tab-butterfly" type="button" role="tab" data-animal="butterfly" aria-controls="lab-panel" aria-selected="false" tabindex="-1"><span class="tab-icon" data-icon="butterfly" aria-hidden="true"></span><span data-animal-name="butterfly">Kupu-kupu</span></button>
+      <button id="tab-cow" type="button" role="tab" data-animal="cow" aria-controls="lab-panel" aria-selected="false" tabindex="-1"><span class="tab-icon" data-icon="cow" aria-hidden="true"></span><span data-animal-name="cow">Lembu</span></button>
+      <button id="tab-chicken" type="button" role="tab" data-animal="chicken" aria-controls="lab-panel" aria-selected="false" tabindex="-1"><span class="tab-icon" data-icon="chicken" aria-hidden="true"></span><span data-animal-name="chicken">Ayam</span></button>
+    </nav>
+    <main>
+      <section id="lab-panel" class="activity-card" role="tabpanel" aria-labelledby="tab-frog" tabindex="0">
+        <div class="activity-heading">
+          <h2 id="activity-title">Kitar Hidup Katak</h2>
+          <div class="heading-actions">
+            <button id="help" type="button" class="secondary-button"><span aria-hidden="true">?</span> <span data-i18n="help">Cara Guna</span></button>
+            <button id="teacher" type="button" class="secondary-button"><span aria-hidden="true">ⓘ</span> <span data-i18n="teacher">Panduan Guru</span></button>
+            <button id="reset" type="button" class="secondary-button"><span aria-hidden="true">↻</span> <span data-i18n="reset">Reset</span></button>
+          </div>
+        </div>
+        <div class="activity-status"><p id="instruction"></p><span id="stage-counter" class="stage-badge"></span></div>
+        <div id="observation">
+          <div id="visual-stage" class="visual-stage">
+            <span id="scene-tag" class="scene-tag"></span>
+            <div id="scene" role="group"></div>
+            <span id="scene-note" class="scene-note"></span>
+          </div>
+          <div class="stage-controls">
+            <div id="stage-steps" class="stage-steps" role="group" data-label="stages"></div>
+            <div class="playback-row">
+              <button id="previous" type="button" class="secondary-button" data-i18n="previous">Sebelum</button>
+              <button id="auto-play" type="button" class="primary-button" aria-pressed="false"></button>
+              <button id="next" type="button" class="secondary-button" data-i18n="next">Seterusnya</button>
+            </div>
+          </div>
+          <p id="teaching" class="teaching" role="status" aria-live="polite" aria-atomic="true"></p>
+          <div id="observation-cycle" class="cycle-summary" hidden></div>
+        </div>
+      </section>
+    </main>
+    <footer><span data-i18n="footer">Kendalikan · Perhatikan · Fahami</span><span data-i18n="simulation">Simulasi pembelajaran</span></footer>
+  </div>
+  <dialog id="info-dialog" class="info-dialog" aria-labelledby="info-title">
+    <button type="button" class="dialog-close" data-close="info-dialog" data-label="close">×</button>
+    <h2 id="info-title"></h2><div id="info-content"></div>
+    <button type="button" class="primary-button" data-close="info-dialog" data-i18n="backLab">Kembali ke makmal</button>
+  </dialog>
+  <noscript>Aktifkan JavaScript untuk menggunakan makmal. 请启用 JavaScript。 Please enable JavaScript.</noscript>
+</body>
+</html>
